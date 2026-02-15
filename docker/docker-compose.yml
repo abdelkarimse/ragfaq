@@ -1,0 +1,21 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    restart: unless-stopped
+    entrypoint: /bin/sh
+    command: 
+      - "-c"
+      - |
+        ollama serve & 
+        sleep 5
+        ollama pull llama3.2:1b
+        ollama pull nomic-embed-text:latest
+        wait
+
+volumes:
+  ollama_data:

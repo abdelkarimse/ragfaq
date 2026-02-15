@@ -1,0 +1,77 @@
+2026-02-15 01:33:41,212 - app_logger - INFO - Starting Uvicorn server at 0.0.0.0:8000
+2026-02-15 01:33:41,230 - app_logger - INFO - LLM Server is starting...
+2026-02-15 01:33:51,050 - app_logger - INFO - LLM Server is shutting down...
+2026-02-15 01:33:54,561 - app_logger - INFO - LLM Server is starting...
+2026-02-15 01:34:13,382 - app_logger - INFO - Initializing FAQ RAG service...
+2026-02-15 01:34:13,388 - app_logger - INFO - Successfully loaded 1773 FAQ entries from CSV
+2026-02-15 01:34:13,388 - app_logger - INFO - Loaded 1773 FAQs from CSV
+2026-02-15 01:34:13,432 - app_logger - INFO - Initialized NVIDIA embeddings with model: nvidia/llama-3.2-nemoretriever-300m-embed-v2
+2026-02-15 01:34:13,432 - app_logger - INFO - Initialized embeddings with model: nvidia/llama-3.2-nemoretriever-300m-embed-v2
+2026-02-15 01:34:14,076 - app_logger - ERROR - Error embedding document: Error code: 401 - {'status': 401, 'title': 'Unauthorized', 'detail': 'Authentication failed'}
+2026-02-15 01:34:14,076 - app_logger - ERROR - Error setting up vector store: Error code: 401 - {'status': 401, 'title': 'Unauthorized', 'detail': 'Authentication failed'}
+2026-02-15 01:34:14,076 - app_logger - ERROR - Error initializing FAQ RAG service: Error code: 401 - {'status': 401, 'title': 'Unauthorized', 'detail': 'Authentication failed'}
+2026-02-15 01:34:14,076 - app_logger - ERROR - Error in health check: Error code: 401 - {'status': 401, 'title': 'Unauthorized', 'detail': 'Authentication failed'}
+2026-02-15 01:34:17,494 - app_logger - INFO - Chatbot query received: hi...
+2026-02-15 01:34:17,494 - app_logger - INFO - Initializing FAQ RAG service...
+2026-02-15 01:34:17,499 - app_logger - INFO - Successfully loaded 1773 FAQ entries from CSV
+2026-02-15 01:34:17,500 - app_logger - INFO - Loaded 1773 FAQs from CSV
+2026-02-15 01:34:17,532 - app_logger - INFO - Initialized NVIDIA embeddings with model: nvidia/llama-3.2-nemoretriever-300m-embed-v2
+2026-02-15 01:34:17,532 - app_logger - INFO - Initialized embeddings with model: nvidia/llama-3.2-nemoretriever-300m-embed-v2
+2026-02-15 01:34:17,532 - app_logger - INFO - Removed existing vector store
+2026-02-15 01:34:17,883 - app_logger - ERROR - Error embedding document: Error code: 401 - {'status': 401, 'title': 'Unauthorized', 'detail': 'Authentication failed'}
+2026-02-15 01:34:17,883 - app_logger - ERROR - Error setting up vector store: Error code: 401 - {'status': 401, 'title': 'Unauthorized', 'detail': 'Authentication failed'}
+2026-02-15 01:34:17,883 - app_logger - ERROR - Error initializing FAQ RAG service: Error code: 401 - {'status': 401, 'title': 'Unauthorized', 'detail': 'Authentication failed'}
+2026-02-15 01:34:17,883 - app_logger - ERROR - Error in chat endpoint: Error code: 401 - {'status': 401, 'title': 'Unauthorized', 'detail': 'Authentication failed'}
+2026-02-15 01:36:53,573 - app_logger - INFO - LLM Server is starting...
+2026-02-15 01:38:18,543 - app_logger - INFO - LLM Server is starting...
+2026-02-15 01:38:27,797 - app_logger - INFO - LLM Server is shutting down...
+2026-02-15 01:38:54,004 - app_logger - INFO - ✓ Using MOCK embeddings for testing (no API key needed)
+2026-02-15 01:38:54,004 - app_logger - INFO - Initializing FAQ RAG service...
+2026-02-15 01:38:54,010 - app_logger - INFO - Successfully loaded 1773 FAQ entries from CSV
+2026-02-15 01:38:54,010 - app_logger - INFO - Loaded 1773 FAQs from CSV
+2026-02-15 01:38:54,057 - app_logger - INFO - Initialized NVIDIA embeddings with model: nvidia/llama-3.2-nemoretriever-300m-embed-v2
+2026-02-15 01:38:54,057 - app_logger - INFO - ✓ Using NVIDIA embeddings: nvidia/llama-3.2-nemoretriever-300m-embed-v2
+2026-02-15 01:38:54,815 - app_logger - ERROR - Error embedding document: Error code: 400 - {'error': 'Your request cannot be validated, it is incorrect. detail={\'type\': \'enum\', \'loc\': (\'body\', \'input_type\'), \'msg\': "Input should be \'query\' or \'passage\'", \'input\': \'document\', \'ctx\': {\'expected\': "\'query\' or \'passage\'"}}'}
+2026-02-15 01:38:54,815 - app_logger - ERROR - Error setting up vector store: Error code: 400 - {'error': 'Your request cannot be validated, it is incorrect. detail={\'type\': \'enum\', \'loc\': (\'body\', \'input_type\'), \'msg\': "Input should be \'query\' or \'passage\'", \'input\': \'document\', \'ctx\': {\'expected\': "\'query\' or \'passage\'"}}'}
+2026-02-15 01:38:54,815 - app_logger - ERROR - Error initializing FAQ RAG service: Error code: 400 - {'error': 'Your request cannot be validated, it is incorrect. detail={\'type\': \'enum\', \'loc\': (\'body\', \'input_type\'), \'msg\': "Input should be \'query\' or \'passage\'", \'input\': \'document\', \'ctx\': {\'expected\': "\'query\' or \'passage\'"}}'}
+2026-02-15 01:39:18,932 - app_logger - INFO - ✓ Using MOCK embeddings for testing (no API key needed)
+2026-02-15 01:39:18,932 - app_logger - INFO - Initializing FAQ RAG service...
+2026-02-15 01:39:18,938 - app_logger - INFO - Successfully loaded 1773 FAQ entries from CSV
+2026-02-15 01:39:18,938 - app_logger - INFO - Loaded 1773 FAQs from CSV
+2026-02-15 01:39:18,981 - app_logger - INFO - Initialized NVIDIA embeddings with model: nvidia/llama-3.2-nemoretriever-300m-embed-v2
+2026-02-15 01:39:18,981 - app_logger - INFO - ✓ Using NVIDIA embeddings: nvidia/llama-3.2-nemoretriever-300m-embed-v2
+2026-02-15 01:39:18,981 - app_logger - INFO - Removed existing vector store
+2026-02-15 01:40:06,075 - app_logger - INFO - ✓ Using MOCK embeddings for testing (no API key needed)
+2026-02-15 01:40:06,075 - app_logger - INFO - Initializing FAQ RAG service...
+2026-02-15 01:40:06,081 - app_logger - INFO - Successfully loaded 1773 FAQ entries from CSV
+2026-02-15 01:40:06,081 - app_logger - INFO - Loaded 1773 FAQs from CSV
+2026-02-15 01:40:06,126 - app_logger - INFO - Initialized NVIDIA embeddings with model: nvidia/llama-3.2-nemoretriever-300m-embed-v2
+2026-02-15 01:40:06,126 - app_logger - INFO - ✓ Using NVIDIA embeddings: nvidia/llama-3.2-nemoretriever-300m-embed-v2
+2026-02-15 01:40:06,127 - app_logger - INFO - Removed existing vector store
+2026-02-15 01:40:22,994 - app_logger - INFO - ✓ Using MOCK embeddings for testing (no API key needed)
+2026-02-15 01:40:22,994 - app_logger - INFO - Initializing FAQ RAG service...
+2026-02-15 01:40:23,000 - app_logger - INFO - Successfully loaded 1773 FAQ entries from CSV
+2026-02-15 01:40:23,000 - app_logger - INFO - Loaded 1773 FAQs from CSV
+2026-02-15 01:40:23,044 - app_logger - INFO - Initialized NVIDIA embeddings with model: nvidia/llama-3.2-nemoretriever-300m-embed-v2
+2026-02-15 01:40:23,044 - app_logger - INFO - ✓ Using NVIDIA embeddings: nvidia/llama-3.2-nemoretriever-300m-embed-v2
+2026-02-15 01:40:23,044 - app_logger - INFO - Removed existing vector store
+2026-02-15 01:40:39,536 - app_logger - INFO - ✓ Using MOCK embeddings for testing (no API key needed)
+2026-02-15 01:40:39,537 - app_logger - INFO - Initializing FAQ RAG service...
+2026-02-15 01:40:39,543 - app_logger - INFO - Successfully loaded 1773 FAQ entries from CSV
+2026-02-15 01:40:39,543 - app_logger - INFO - Loaded 1773 FAQs from CSV
+2026-02-15 01:40:39,590 - app_logger - INFO - Initialized NVIDIA embeddings with model: nvidia/llama-3.2-nemoretriever-300m-embed-v2
+2026-02-15 01:40:39,590 - app_logger - INFO - ✓ Using NVIDIA embeddings: nvidia/llama-3.2-nemoretriever-300m-embed-v2
+2026-02-15 01:40:39,590 - app_logger - INFO - Removed existing vector store
+2026-02-15 01:42:39,142 - app_logger - INFO - ✓ Using MOCK embeddings for testing (no API key needed)
+2026-02-15 01:42:39,142 - app_logger - INFO - Initializing FAQ RAG service...
+2026-02-15 01:42:39,148 - app_logger - INFO - Successfully loaded 1773 FAQ entries from CSV
+2026-02-15 01:42:39,148 - app_logger - INFO - Loaded 1773 FAQs from CSV
+2026-02-15 01:42:39,148 - app_logger - INFO - ✓ Using MOCK embeddings (USE_MOCK_EMBEDDINGS=true)
+2026-02-15 01:42:39,148 - app_logger - INFO - ✓ Using MOCK embeddings for testing (no API key needed)
+2026-02-15 01:42:39,148 - app_logger - INFO - Removed existing vector store
+2026-02-15 01:42:39,783 - app_logger - INFO - Vector store created with 1773 FAQ documents
+2026-02-15 01:42:39,784 - app_logger - INFO - FAQ RAG service initialized successfully
+2026-02-15 01:42:39,785 - app_logger - INFO - Banking FAQ Chatbot initialized
+2026-02-15 01:42:39,787 - app_logger - INFO - Query matched with confidence: 0.16
+2026-02-15 01:42:39,788 - app_logger - INFO - Query matched with confidence: 0.24
+2026-02-15 01:42:39,789 - app_logger - INFO - Query matched with confidence: 0.19

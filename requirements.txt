@@ -1,0 +1,19 @@
+# API server
+fastapi
+uvicorn[standard]
+
+# LangChain & RAG
+langchain
+langchain_community
+langchain_core
+langchain-text-splitters
+langchain_chroma
+langchain-ollama
+
+# NVIDIA Embeddings
+openai
+
+# Configuration & Utilities
+pydantic
+python-dotenv
+requests
